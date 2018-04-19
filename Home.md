@@ -13,6 +13,8 @@ https://docs.microsoft.com/en-us/dotnet/csharp/programing-guide
 ## SPECIALS:
 
 https://www.dotnetperls.com/func 
+difference between funcstring and delegate
+
 
 ## VS TIPS:
 
