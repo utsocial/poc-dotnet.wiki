@@ -8,6 +8,7 @@
 
 https://w3shools.com/asp
 https://tutorialspoint.com/csharp/index.html
+https://docs.microsoft.com/en-us/dotnet/csharp/programing-guide
 
 ## VS TIPS:
 
