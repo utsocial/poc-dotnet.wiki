@@ -10,6 +10,10 @@ https://w3shools.com/asp
 https://tutorialspoint.com/csharp/index.html
 https://docs.microsoft.com/en-us/dotnet/csharp/programing-guide
 
+## SPECIALS:
+
+https://www.dotnetperls.com/func 
+
 ## VS TIPS:
 
 * use right click over vars to get: Quick actions and refactories (ej: create a property)
@@ -18,4 +22,4 @@ https://docs.microsoft.com/en-us/dotnet/csharp/programing-guide
 ## SHORTCUT AND CODE FASTER:
 
 * https://www.youtube.com/watch?v=IPc1HP1QAog
-# 
+
